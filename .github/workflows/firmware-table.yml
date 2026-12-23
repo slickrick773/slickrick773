@@ -1,0 +1,29 @@
+name: Firmware table
+
+on:
+  schedule:
+    - cron: "43 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: firmware-table
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Rebuild the table from each pull request's state
+        run: |
+          git clone -q --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+          cd repo
+          python3 tools/firmware_table.py
+          if git diff --quiet; then exit 0; fi
+          git config user.name "slickrick773"
+          git config user.email "24517520+slickrick773@users.noreply.github.com"
+          git commit -q -am "Update the firmware table"
+          git push -q

@@ -1,0 +1,44 @@
+[
+  {"name": "Marauder", "repo": "justcallmekoko/ESP32Marauder", "sep": "; ", "items": [
+    {"text": "board support, in `develop`", "landed": true},
+    {"text": "clean boot {1691}"},
+    {"text": "wardrive BLE bridge {1671}"},
+    {"text": "USB serial {1669}"},
+    {"text": "CLI scan messages {1661}"}]},
+  {"name": "Bruce", "repo": "BruceDevices/firmware", "items": [
+    {"text": "board port {2995}"},
+    {"text": "audio fix {2994}"},
+    {"text": "clean boot {3067}"},
+    {"text": "header docs {2998}"}]},
+  {"name": "Launcher", "repo": "bmorcelli/Launcher", "items": [
+    {"text": "board port {458}"}]},
+  {"name": "GhostESP", "repo": "GhostESP-Revival/GhostESP", "items": [
+    {"text": "board support {433}"}]},
+  {"name": "Picoware", "repo": "jblanked/Picoware", "items": [
+    {"text": "board port {361}"},
+    {"text": "audio {373}"},
+    {"text": "Wi-Fi and timer fixes {372} {374} {360}"}]},
+  {"name": "PorkChop", "repo": "Xombi3/Porkchop-cyd-Port", "items": [
+    {"text": "board port {11}"},
+    {"text": "WarDriveGo bridge {14}"}]},
+  {"name": "SquachWatch", "repo": "skizzophrenic/SquachWatch-CYD", "items": [
+    {"text": "board support {83}"},
+    {"text": "touch without calibration and GPS over I²C {161}"}]},
+  {"name": "WardriveESP", "repo": "RocketGod-git/wardriveesp-community", "items": [
+    {"text": "board port {2}"}]},
+  {"name": "umbravox", "repo": "Em3ritus/umbravox", "items": [
+    {"text": "board support {1}"},
+    {"text": "handheld UI and browser installer {2}"}]},
+  {"name": "rune", "repo": "Baph0Mau5/rune", "items": [
+    {"text": "battery gauge and GPS over I²C {2}"},
+    {"text": "GPS line fix {3}"},
+    {"text": "bonded BLE link {4}"}]},
+  {"name": "SGT WARHOG", "repo": "0ct0sec/SGTWARHOG", "items": [
+    {"text": "3.5-inch board {1}"}]},
+  {"name": "AWOKxDAG", "repo": "dagnazty/awokxdag", "items": [
+    {"text": "board profile {11}"}]},
+  {"name": "Piglet", "repo": "Hamspiced/piglet", "items": [
+    {"text": "board port and mesh node {20}"}]},
+  {"name": "ChimeraBLE", "repo": "MatthewKuKanich/ChimeraBLE", "items": [
+    {"text": "board target with touch UI {2}"}]}
+]
