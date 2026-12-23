@@ -1,28 +1,78 @@
-### slickrick773 🏴‍☠️
+<p align="center">
+  <a href="https://github.com/slickrick773/lookout"><img src="https://raw.githubusercontent.com/slickrick773/lookout/main/media/lookout-boot.png" height="250" alt="Lookout's boot screen"></a>
+  <a href="https://github.com/slickrick773/skinwalker"><img src="https://raw.githubusercontent.com/slickrick773/skinwalker/main/media/skinwalker-boot.png" height="250" alt="Skinwalker's boot screen"></a>
+</p>
 
-**Security researcher — embedded, wireless, RF.**
+<h3 align="center">slickrick773 🏴‍☠️</h3>
 
-I bring firmware up on new boards, dig out what the datasheets leave out,
-and prove every claim on real hardware.
+<p align="center"><b>Security researcher: embedded, wireless, RF.</b><br>
+I bring firmware up on new boards, dig out what the datasheets leave out,<br>and prove every claim on real hardware.</p>
 
-`Wi-Fi` · `BLE` · `sub-GHz` · `RF` · `GPS` · `hardware RE`
+<p align="center">
+  <a href="https://discord.com/users/257432464815947776"><img src="https://img.shields.io/badge/Discord-slickrick773-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.instagram.com/slickrick773_/"><img src="https://img.shields.io/badge/Instagram-slickrick773__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.youtube.com/@SlickyRicky773"><img src="https://img.shields.io/badge/YouTube-SlickyRicky773-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+</p>
 
-[Discord](https://discord.com/users/257432464815947776) · [Instagram](https://www.instagram.com/slickrick773_/) · [YouTube](https://www.youtube.com/@SlickyRicky773)
+## Try it
 
-### ESP32-C5-BSP
+Plug a board into desktop Chrome or Edge. Nothing to install.
 
-**[ESP32-C5-BSP](https://github.com/slickrick773/ESP32-C5-BSP)** is board support for the Waveshare ESP32-C5 3.5-inch and 2.8-inch touch boards: display, touch, GPS, speaker and microphone, clock, IMU, battery and microSD. Every capability is tagged by how it was proven, and the [hardware findings](https://github.com/slickrick773/ESP32-C5-BSP/blob/main/docs/HARDWARE-FINDINGS.md) record what the bench showed, including the things that did not work.
+<p>
+  <a href="https://slickrick773.github.io/lookout/"><img src="https://img.shields.io/badge/FLASH-LOOKOUT-39FF14?style=for-the-badge&labelColor=111111" alt="Flash Lookout"></a>
+  <a href="https://slickrick773.github.io/skinwalker/"><img src="https://img.shields.io/badge/FLASH-SKINWALKER-FF3B30?style=for-the-badge&labelColor=111111" alt="Flash Skinwalker"></a>
+  <a href="https://slickrick773.github.io/ESP32-C5-BSP/"><img src="https://img.shields.io/badge/RUN-BOARD%20DOCTOR-00B2FF?style=for-the-badge&labelColor=111111" alt="Run the board doctor"></a>
+  <a href="https://github.com/slickrick773/waveshare-c5-35-battery-case"><img src="https://img.shields.io/badge/PRINT-THE%20CASE-FFB000?style=for-the-badge&labelColor=111111" alt="Print the case"></a>
+</p>
 
-Install from the PlatformIO registry as `slickrick773/ESP32-C5-BSP`.
+## What I make
 
-### My own firmware
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **[Lookout](https://github.com/slickrick773/lookout)**: a handheld that watches for cameras, trackers and drones on Wi-Fi and Bluetooth. v0.1.0, with a [browser flasher](https://slickrick773.github.io/lookout/).
-- **[Skinwalker](https://github.com/slickrick773/skinwalker)**: a handheld that plays the signals a detector should catch, to test one. v0.1.0, with a [browser flasher](https://slickrick773.github.io/skinwalker/).
+### [Lookout](https://github.com/slickrick773/lookout)
+[![release](https://img.shields.io/github/v/release/slickrick773/lookout?style=flat-square&color=39FF14&labelColor=111111)](https://github.com/slickrick773/lookout/releases/latest)
 
-### One board, fourteen firmwares
+A handheld that watches for cameras, trackers and drones on Wi-Fi and Bluetooth.
 
-I brought the Waveshare ESP32-C5-Touch-LCD-3.5 up on each of these and carry the fixes upstream.
+</td>
+<td width="50%" valign="top">
+
+### [Skinwalker](https://github.com/slickrick773/skinwalker)
+[![release](https://img.shields.io/github/v/release/slickrick773/skinwalker?style=flat-square&color=FF3B30&labelColor=111111)](https://github.com/slickrick773/skinwalker/releases/latest)
+
+A handheld that plays the signals a detector should catch, to test one.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### [ESP32-C5-BSP](https://github.com/slickrick773/ESP32-C5-BSP)
+[![release](https://img.shields.io/github/v/release/slickrick773/ESP32-C5-BSP?style=flat-square&color=00B2FF&labelColor=111111)](https://github.com/slickrick773/ESP32-C5-BSP/releases/latest)
+
+Board support for the Waveshare ESP32-C5 3.5-inch and 2.8-inch touch boards. Every capability is tagged by how it was proven; the [hardware findings](https://github.com/slickrick773/ESP32-C5-BSP/blob/main/docs/HARDWARE-FINDINGS.md) include what did not work.
+
+</td>
+<td valign="top">
+
+### [Battery case](https://github.com/slickrick773/waveshare-c5-35-battery-case)
+
+A deeper 3D-printed back for the 3.5-inch board, with room for a 3000 mAh battery, a speaker and two antenna jacks. One piece, no supports, no glue.
+
+</td>
+</tr>
+</table>
+
+## One board, fourteen firmwares
+
+I brought the Waveshare ESP32-C5-Touch-LCD-3.5 up on each of these and carry the fixes upstream. **Eleven have my work merged; three are in review.**
+
+<details>
+<summary><b>The full list, with every pull request</b></summary>
+
+<br>
 
 | Firmware | Landed | In review |
 |---|---|---|
@@ -36,9 +86,11 @@ I brought the Waveshare ESP32-C5-Touch-LCD-3.5 up on each of these and carry the
 | [WardriveESP](https://github.com/RocketGod-git/wardriveesp-community) | board port [#2](https://github.com/RocketGod-git/wardriveesp-community/pull/2) | |
 | [umbravox](https://github.com/Em3ritus/umbravox) | board support [#1](https://github.com/Em3ritus/umbravox/pull/1), handheld UI and browser installer [#2](https://github.com/Em3ritus/umbravox/pull/2) | |
 | [rune](https://github.com/Baph0Mau5/rune) | battery gauge and GPS over I²C [#2](https://github.com/Baph0Mau5/rune/pull/2), GPS line fix [#3](https://github.com/Baph0Mau5/rune/pull/3), bonded BLE link [#4](https://github.com/Baph0Mau5/rune/pull/4) | |
+| [SGT WARHOG](https://github.com/0ct0sec/SGTWARHOG) | 3.5-inch board [#1](https://github.com/0ct0sec/SGTWARHOG/pull/1) | |
 | [AWOKxDAG](https://github.com/dagnazty/awokxdag) | | board profile [#11](https://github.com/dagnazty/awokxdag/pull/11) |
 | [Piglet](https://github.com/Hamspiced/piglet) | | board port and mesh node [#20](https://github.com/Hamspiced/piglet/pull/20) |
 | [ChimeraBLE](https://github.com/MatthewKuKanich/ChimeraBLE) | | board target with touch UI [#2](https://github.com/MatthewKuKanich/ChimeraBLE/pull/2) |
-| [SGT WARHOG](https://github.com/0ct0sec/SGTWARHOG) | | 3.5-inch board [#1](https://github.com/0ct0sec/SGTWARHOG/pull/1) |
+
+</details>
 
 [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aslickrick773)
