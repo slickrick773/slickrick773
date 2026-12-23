@@ -94,3 +94,11 @@ I brought the Waveshare ESP32-C5-Touch-LCD-3.5 up on each of these and carry the
 </details>
 
 [All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aslickrick773)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/slickrick773/slickrick773/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/slickrick773/slickrick773/output/snake.svg">
+    <img src="https://raw.githubusercontent.com/slickrick773/slickrick773/output/snake-dark.svg" alt="A snake eating my contribution graph">
+  </picture>
+</p>
