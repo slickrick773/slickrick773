@@ -1,66 +1,46 @@
 <p align="center">
-  <a href="https://github.com/slickrick773/lookout"><img src="https://raw.githubusercontent.com/slickrick773/lookout/main/media/lookout-boot.png" height="250" alt="Lookout's boot screen"></a>
-  <a href="https://github.com/slickrick773/skinwalker"><img src="https://raw.githubusercontent.com/slickrick773/skinwalker/main/media/skinwalker-boot.png" height="250" alt="Skinwalker's boot screen"></a>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
+  <img src="assets/hero.svg" width="100%" alt="slickrick773">
+</picture>
 </p>
-
-<h3 align="center">slickrick773 🏴‍☠️</h3>
 
 <p align="center"><b>Security researcher: embedded, wireless, RF.</b><br>
-I bring firmware up on new boards, dig out what the datasheets leave out,<br>and prove every claim on real hardware.</p>
+I bring firmware up on new boards, dig out what the datasheets leave out,<br>and prove every claim on real hardware. 🏴‍☠️</p>
 
 <p align="center">
-  <a href="https://discord.com/users/257432464815947776"><img src="https://img.shields.io/badge/Discord-slickrick773-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://www.instagram.com/slickrick773_/"><img src="https://img.shields.io/badge/Instagram-slickrick773__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.youtube.com/@SlickyRicky773"><img src="https://img.shields.io/badge/YouTube-SlickyRicky773-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-</p>
-
-## Try it
-
-Plug a board into desktop Chrome or Edge. Nothing to install.
-
-<p>
-  <a href="https://slickrick773.github.io/lookout/"><img src="https://img.shields.io/badge/FLASH-LOOKOUT-39FF14?style=for-the-badge&labelColor=111111" alt="Flash Lookout"></a>
-  <a href="https://slickrick773.github.io/skinwalker/"><img src="https://img.shields.io/badge/FLASH-SKINWALKER-FF3B30?style=for-the-badge&labelColor=111111" alt="Flash Skinwalker"></a>
-  <a href="https://slickrick773.github.io/ESP32-C5-BSP/"><img src="https://img.shields.io/badge/RUN-BOARD%20DOCTOR-00B2FF?style=for-the-badge&labelColor=111111" alt="Run the board doctor"></a>
-  <a href="https://github.com/slickrick773/waveshare-c5-35-battery-case"><img src="https://img.shields.io/badge/PRINT-THE%20CASE-FFB000?style=for-the-badge&labelColor=111111" alt="Print the case"></a>
+<a href="https://discord.com/users/257432464815947776"><img src="assets/soc-discord.svg" width="120" alt="Discord"></a>
+<a href="https://www.instagram.com/slickrick773_/"><img src="assets/soc-instagram.svg" width="120" alt="Instagram"></a>
+<a href="https://www.youtube.com/@SlickyRicky773"><img src="assets/soc-youtube.svg" width="120" alt="Youtube"></a>
 </p>
 
 ## What I make
 
+Plug a board into desktop Chrome or Edge to flash it. Nothing to install.
+
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### [Lookout](https://github.com/slickrick773/lookout)
-[![release](https://img.shields.io/github/v/release/slickrick773/lookout?style=flat-square&color=39FF14&labelColor=111111)](https://github.com/slickrick773/lookout/releases/latest)
-
-A handheld that watches for cameras, trackers and drones on Wi-Fi and Bluetooth.
-
+<a href="https://github.com/slickrick773/lookout"><img src="assets/lookout.svg" width="100%" alt="Lookout"></a>
+<p>A handheld that watches for cameras, trackers and drones on Wi-Fi and Bluetooth.</p>
+<a href="https://slickrick773.github.io/lookout/"><img src="assets/btn-lookout.svg" width="200" align="middle" alt="Flash Lookout"></a> <a href="https://github.com/slickrick773/lookout/releases/latest"><img src="https://img.shields.io/github/v/release/slickrick773/lookout?style=flat-square&color=485860&labelColor=101018" align="middle" alt="release"></a>
 </td>
 <td width="50%" valign="top">
-
-### [Skinwalker](https://github.com/slickrick773/skinwalker)
-[![release](https://img.shields.io/github/v/release/slickrick773/skinwalker?style=flat-square&color=FF3B30&labelColor=111111)](https://github.com/slickrick773/skinwalker/releases/latest)
-
-A handheld that plays the signals a detector should catch, to test one.
-
+<a href="https://github.com/slickrick773/skinwalker"><img src="assets/skinwalker.svg" width="100%" alt="Skinwalker"></a>
+<p>A handheld that plays the signals a detector should catch, to test one.</p>
+<a href="https://slickrick773.github.io/skinwalker/"><img src="assets/btn-skinwalker.svg" width="200" align="middle" alt="Flash Skinwalker"></a> <a href="https://github.com/slickrick773/skinwalker/releases/latest"><img src="https://img.shields.io/github/v/release/slickrick773/skinwalker?style=flat-square&color=485860&labelColor=101018" align="middle" alt="release"></a>
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### [ESP32-C5-BSP](https://github.com/slickrick773/ESP32-C5-BSP)
-[![release](https://img.shields.io/github/v/release/slickrick773/ESP32-C5-BSP?style=flat-square&color=00B2FF&labelColor=111111)](https://github.com/slickrick773/ESP32-C5-BSP/releases/latest)
-
-Board support for the Waveshare ESP32-C5 3.5-inch and 2.8-inch touch boards. Every capability is tagged by how it was proven; the [hardware findings](https://github.com/slickrick773/ESP32-C5-BSP/blob/main/docs/HARDWARE-FINDINGS.md) include what did not work.
-
+<td width="50%" valign="top">
+<a href="https://github.com/slickrick773/ESP32-C5-BSP"><img src="assets/bsp.svg" width="100%" alt="ESP32-C5-BSP"></a>
+<p>Board support for the Waveshare ESP32-C5 3.5-inch and 2.8-inch touch boards. Every capability is tagged by how it was proven; the <a href="https://github.com/slickrick773/ESP32-C5-BSP/blob/main/docs/HARDWARE-FINDINGS.md">hardware findings</a> include what did not work.</p>
+<a href="https://slickrick773.github.io/ESP32-C5-BSP/"><img src="assets/btn-bsp.svg" width="200" align="middle" alt="Run ESP32-C5-BSP"></a> <a href="https://github.com/slickrick773/ESP32-C5-BSP/releases/latest"><img src="https://img.shields.io/github/v/release/slickrick773/ESP32-C5-BSP?style=flat-square&color=485860&labelColor=101018" align="middle" alt="release"></a>
 </td>
-<td valign="top">
-
-### [Battery case](https://github.com/slickrick773/waveshare-c5-35-battery-case)
-
-A deeper 3D-printed back for the 3.5-inch board, with room for a 3000 mAh battery, a speaker and two antenna jacks. One piece, no supports, no glue.
-
+<td width="50%" valign="top">
+<a href="https://github.com/slickrick773/waveshare-c5-35-battery-case"><img src="assets/case.svg" width="100%" alt="Battery case"></a>
+<p>A deeper 3D-printed back for the 3.5-inch board, with room for a 3000 mAh battery, a speaker and two antenna jacks. One piece, no supports, no glue.</p>
+<a href="https://github.com/slickrick773/waveshare-c5-35-battery-case"><img src="assets/btn-case.svg" width="200" align="middle" alt="Print Battery case"></a>
 </td>
 </tr>
 </table>
@@ -100,7 +80,6 @@ I brought the Waveshare ESP32-C5-Touch-LCD-3.5 up on each of these and carry the
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/slickrick773/slickrick773/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/slickrick773/slickrick773/output/snake.svg">
-    <img src="https://raw.githubusercontent.com/slickrick773/slickrick773/output/snake-dark.svg" alt="A snake eating my contribution graph">
+    <img src="https://raw.githubusercontent.com/slickrick773/slickrick773/output/snake.svg" alt="A snake eating my contribution graph">
   </picture>
 </p>
